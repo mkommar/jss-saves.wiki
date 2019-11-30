@@ -10,6 +10,9 @@ https://github.com/microsoft/TypeScript-Node-Starter
    -- Has writing tests
    -- Has ESLint
 
+Using jest over mocha
+
+
 Express.js Backend with TypeScript, Swagger UI, and Docker Compose
 https://itnext.io/express-js-backend-with-typescript-swagger-ui-and-docker-compose-f77143860bc8
 
