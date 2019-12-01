@@ -23,3 +23,6 @@ REST calls for loading cart
 REST calls for showing cart
 
 REST calls for checking cart
+
+per-user cart/sessions
+
